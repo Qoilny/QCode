@@ -45,4 +45,4 @@
 use 'stl'
 
 welcome_msg :str = 'Hello, QCode!'
-console.say([welcome_msg])
+console.say(welcome_msg)

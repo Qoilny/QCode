@@ -15,6 +15,12 @@
   <em>A programming language with its own ecosystem</em>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Qoilny/QCode/releases/download/v0.10.1-alpha/QCode_Installer_v0.10.1-alpha.exe">
+    <img src="https://img.shields.io/badge/Скачать%20%2F%20Download-9c4199?style=for-the-badge&logo=github&logoColor=white" alt="Download QCode">
+  </a>
+</p>
+
 ---
 
 ## RU

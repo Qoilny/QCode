@@ -5,7 +5,7 @@
 <h1 align="center">QCode Programming Language</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-v0.10.1--alpha-9c4199?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/version-v0.11.0--alpha-9c4199?style=for-the-badge" alt="Version">
   <img src="https://img.shields.io/badge/platform-Windows-2d2d2d?style=for-the-badge" alt="Platform">
   <img src="https://img.shields.io/badge/status-Active--Development-success?style=for-the-badge" alt="Status">
 </p>
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Qoilny/QCode/releases/download/v0.10.1-alpha/QCode_Installer_v0.10.1-alpha.exe">
+  <a href="https://github.com/Qoilny/QCode/releases/download/v0.11.0-alpha/QCode_Installer_v0.11.0-alpha.exe">
     <img src="https://img.shields.io/badge/Скачать%20%2F%20Download-9c4199?style=for-the-badge&logo=github&logoColor=white" alt="Download QCode">
   </a>
 </p>
